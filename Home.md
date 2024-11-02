@@ -7,3 +7,4 @@
 ## Todo list
 * add expected chunks
 * add distributor
+* add interactive ingester of the csv
