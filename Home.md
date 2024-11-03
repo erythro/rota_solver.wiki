@@ -5,6 +5,5 @@
 * https://github.com/google/or-tools/blob/main/examples/python/shift_scheduling_sat.py
 * https://developers.google.com/optimization/support/resources - not read these but might be useful?
 ## Todo list
-* add expected chunks
 * add distributor
 * add interactive ingester of the csv
