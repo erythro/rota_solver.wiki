@@ -7,3 +7,4 @@
 ## Todo list
 * add distributor
 * add interactive ingester of the csv
+* add serve with/don't serve with preferences
