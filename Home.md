@@ -6,5 +6,4 @@
 * https://developers.google.com/optimization/support/resources - not read these but might be useful?
 ## Todo list
 * add interactive ingester of the csv
-* add serve with/don't serve with preferences
 * add unavailability
